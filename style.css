@@ -1,0 +1,36 @@
+    body {
+      background-color: #fff;
+      margin: 40px;
+    }
+    .form-container {
+      border: 1px solid #ccc;
+      padding: 30px;
+      border-radius: 8px;
+      max-width: 650px;
+      margin: auto;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .logo {
+      width: 100px;
+      margin-bottom: 15px;
+    }
+    h2 {
+      color: #006747;
+    }
+    h4 {
+      color: #007b5e;
+      margin-top: 25px;
+    }
+    .form-group {
+      display: flex;
+      align-items: center;
+      margin-bottom: 15px;
+    }
+    .form-group label {
+      width: 100px; /* Adjust this value to move the text field horizontally */
+      margin: 0;
+    }
+    .form-group input,
+    .form-group select {
+      flex: 1;
+    }  
